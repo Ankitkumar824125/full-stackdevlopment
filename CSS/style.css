@@ -1,0 +1,38 @@
+h1{
+    color: crimson;
+    color: rgb(255,0,0);
+    text-align: center;
+    font-weight: 100;
+    text-decoration: underline;
+    line-height: 0em;
+    letter-spacing: normal;
+    font-size: xx-small;
+}
+p{
+    color: greenyellow;
+    background-color: blue;
+    font-weight: 200;
+    text-decoration: line-through;
+    line-height: normal;
+    letter-spacing: 0cm;
+    font-size: small;
+}
+h2{
+    color: orange;
+    color:#ffff; 
+    text-decoration: double;
+    text-decoration: none;
+    line-height: 0%;
+    word-spacing: width;
+    font-size: x-large;
+}
+h3{
+    color: purple;
+    background-color: yellow;
+    text-align: right;
+    font-weight: 900;
+    text-decoration: overline;
+    line-height: 2em;
+    letter-spacing: 0.5cm;
+    font-size: larger;
+}
